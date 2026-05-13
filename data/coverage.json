@@ -1,0 +1,71 @@
+{
+  "fiberCities": [
+    {
+      "id": "cdmx",
+      "name": "Ciudad de México",
+      "nameEn": "Mexico City",
+      "lat": 19.4326,
+      "lng": -99.1332,
+      "services": ["Fibra Óptica", "Microondas", "Data Center"],
+      "status": "Activo",
+      "fiberRadiusKm": 35,
+      "tier": "metro"
+    },
+    {
+      "id": "mty",
+      "name": "Monterrey",
+      "nameEn": "Monterrey",
+      "lat": 25.6866,
+      "lng": -100.3161,
+      "services": ["Fibra Óptica", "Microondas"],
+      "status": "Activo",
+      "fiberRadiusKm": 22,
+      "tier": "metro"
+    },
+    {
+      "id": "gdl",
+      "name": "Guadalajara",
+      "nameEn": "Guadalajara",
+      "lat": 20.6597,
+      "lng": -103.3496,
+      "services": ["Fibra Óptica", "Microondas"],
+      "status": "Activo",
+      "fiberRadiusKm": 20,
+      "tier": "metro"
+    },
+    {
+      "id": "qro",
+      "name": "Querétaro",
+      "nameEn": "Querétaro",
+      "lat": 20.5888,
+      "lng": -100.3899,
+      "services": ["Fibra Óptica"],
+      "status": "Activo",
+      "fiberRadiusKm": 12,
+      "tier": "regional"
+    },
+    {
+      "id": "pue",
+      "name": "Puebla",
+      "nameEn": "Puebla",
+      "lat": 19.0414,
+      "lng": -98.2063,
+      "services": ["Fibra Óptica"],
+      "status": "Activo",
+      "fiberRadiusKm": 12,
+      "tier": "regional"
+    }
+  ],
+  "microwaveNodes": [
+    { "id": "slp",   "name": "San Luis Potosí",  "lat": 22.1565, "lng": -100.9855, "status": "Activo" },
+    { "id": "ags",   "name": "Aguascalientes",    "lat": 21.8853, "lng": -102.2916, "status": "Activo" },
+    { "id": "leo",   "name": "León",               "lat": 21.1221, "lng": -101.6824, "status": "Activo" },
+    { "id": "tij",   "name": "Tijuana",             "lat": 32.5149, "lng": -117.0382, "status": "Activo" },
+    { "id": "mer",   "name": "Mérida",              "lat": 20.9674, "lng": -89.5926,  "status": "Activo" },
+    { "id": "tol",   "name": "Toluca",              "lat": 19.2826, "lng": -99.6557,  "status": "Activo" },
+    { "id": "ver",   "name": "Veracruz",            "lat": 19.1738, "lng": -96.1342,  "status": "Activo" },
+    { "id": "her",   "name": "Hermosillo",          "lat": 29.0729, "lng": -110.9559, "status": "Activo" },
+    { "id": "chi",   "name": "Chihuahua",           "lat": 28.6353, "lng": -106.0889, "status": "Activo" },
+    { "id": "tam",   "name": "Tampico",             "lat": 22.2331, "lng": -97.8617,  "status": "Activo" }
+  ]
+}
